@@ -1,0 +1,10 @@
+name = "order_check"
+version = "0.1.0"
+defaultTargets = ["order_check"]
+
+[[lean_lib]]
+name = "OrderCheck"
+
+[[lean_exe]]
+name = "order_check"
+root = "Main"
